@@ -119,7 +119,9 @@ expression 속성은 안전하게 변경하지 않습니다.
 | `if-fill`, `if-crop`                      | `fit=fill`                  |
 | `if-fit-auto`                             | `fit=auto`                  |
 | `if-webp`, `if-avif`, `if-jpeg`, `if-png` | 해당 format                 |
-| `if-auto`                                 | format 생략                 |
+| `if-auto`                                 | format 생략 (기본 format)   |
+
+format을 생략하면 Image Forge는 WebP로 응답합니다. SVG 이미지는 SVG 그대로 응답합니다.
 
 토큰은 작성 순서대로 처리하며 같은 옵션의 마지막 토큰이 우선합니다. width 토큰 없이 다른 인식 토큰을 사용하면 `w=0`이 자동으로 추가됩니다.
 
